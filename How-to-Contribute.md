@@ -35,7 +35,7 @@ git clone git@github.com:YOUR-USERNAME/YOUR-FORKED-REPO.git
 cd into/cloned/fork-repo
 
 # Add 'upstream' repo to list of remotes
-git remote add upstream git@github.com:rahulthampi/gamification-platform-backend.git
+git remote add upstream https://github.com/Codebrahma/gamification-platform-backend.git
 
 # Verify the new remote named 'upstream'
 git remote -v
