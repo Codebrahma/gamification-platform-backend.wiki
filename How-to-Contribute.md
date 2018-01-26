@@ -32,7 +32,7 @@ git clone git@github.com:YOUR-USERNAME/YOUR-FORKED-REPO.git
 2. Add remote from original repository in your forked repository:
 ```.bash
 cd into/cloned/fork-repo
-https://github.com/Codebrahma/gamification-platform-backend
+git remote add upstream git@github.com:rahulthampi/gamification-platform-backend.git
 git fetch upstream
 ```
 3. Updating your fork from original repo to keep up with their changes:
