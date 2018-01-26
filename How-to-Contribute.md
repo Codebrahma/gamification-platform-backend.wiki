@@ -11,7 +11,7 @@
 Check out the [issues list](https://github.com/Codebrahma/gamification-platform-backend/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue).
 
 ## Contribution work flow.
-1. Fork the repo. (Direct clone work. If you didn't read this it shows that you are a lazy person. Why ? Because we spend so much of time creating ReadMe and then you will try with direct clone which won't work. Now that it doesn't work you will blame us for not giving Write access. Eventually you will end up reading this since we will point this out)
+1. Fork the repo. (Direct clone won't work. If you didn't read this it shows that you are a lazy person. Why ? Because we spend so much of time creating ReadMe and then you will try with direct clone which won't work. Now that it doesn't work you will blame us for not giving Write access. Eventually you will end up reading this since we will point this out)
 2. Clone your fork.
 3. Make a branch for your feature or bug fix
 4. `yarn` to install dependencies
