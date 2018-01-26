@@ -31,10 +31,25 @@ git clone git@github.com:YOUR-USERNAME/YOUR-FORKED-REPO.git
 ```
 2. Add remote from original repository in your forked repository:
 ```.bash
+# navigate into project directory
 cd into/cloned/fork-repo
+
+# Add 'upstream' repo to list of remotes
 git remote add upstream git@github.com:rahulthampi/gamification-platform-backend.git
-git fetch upstream
+
+# Verify the new remote named 'upstream'
+git remote -v
 ```
+Whenever you want to update your fork with the latest upstream changes, you'll need to first fetch the upstream repo's branches and latest commits to bring them into your repository:
+
+```.bash
+# Fetch from upstream remote
+git fetch upstream
+
+# View all branches, including those from upstream
+git branch -va
+```
+
 3. Updating your fork from original repo to keep up with their changes:
 ```.bash
 git pull upstream master
