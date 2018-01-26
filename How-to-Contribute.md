@@ -26,13 +26,19 @@ Check out the [issues list](https://github.com/Codebrahma/gamification-platform-
 
 ## How to sync your Fork with the latest ?
 1. Clone your fork:
+```.bash
 git clone git@github.com:YOUR-USERNAME/YOUR-FORKED-REPO.git
+```
 2. Add remote from original repository in your forked repository:
+```.bash
 cd into/cloned/fork-repo
 https://github.com/Codebrahma/gamification-platform-backend
 git fetch upstream
+```
 3. Updating your fork from original repo to keep up with their changes:
+```.bash
 git pull upstream master
+```
 
 ### Prerequisites to contribution
 
