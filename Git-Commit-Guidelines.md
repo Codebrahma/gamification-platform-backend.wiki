@@ -1,4 +1,4 @@
-Good commit messages serve at least three important purposes:
+Good commit messages serve at least these below important purposes:
 
 * To speed up the reviewing process.
 
