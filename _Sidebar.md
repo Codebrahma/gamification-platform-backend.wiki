@@ -4,7 +4,7 @@
 **Contributing**
 * [[How to Contribute]]
 * [[Coding Guidelines]]
-* [[Git commit guidelines]]
+* [[Git Commit Guidelines]]
 
 **Documentation**
 * [API](https://github.com/Codebrahma/gamification-platform-backend)
