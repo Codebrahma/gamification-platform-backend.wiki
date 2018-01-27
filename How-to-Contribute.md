@@ -16,11 +16,12 @@ Check out the [issues list](https://github.com/Codebrahma/gamification-platform-
 3. Make a branch for your feature or bug fix
 4. `yarn` to install dependencies
 5. Write the code with complete test coverage
-6. Commit your changes
+6. Add yourself to the [contributor's list](https://github.com/Codebrahma/gamification-platform-backend/blob/dev/CONTRIBUTORS.md) by doing `yarn contributors:add`
+7. Commit your changes
  - [Commitizen](https://github.com/commitizen/cz-cli) works with this repo. You can install the CLI globally (`yarn global add commitizen`) where you can then create formatted commit messages with `git cz` by filling out a few required fields
-7. Push your branch to your fork
-8. Create a pull request from your branch on your fork to `dev` on this repo
-9. Get your work merged in!
+8. Push your branch to your fork
+9. Create a pull request from your branch on your fork to `dev` on this repo
+10. Get your work merged in!
 
 **Note:** For more information on how to install NPM modules globally on UNIX systems without resorting to `sudo`, refer to [this guide](http://www.johnpapa.net/how-to-use-npm-global-without-sudo-on-osx/).
 
