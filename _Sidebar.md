@@ -12,4 +12,4 @@
 **Documentation**
 * [API](https://github.com/Codebrahma/gamification-platform-backend)
 
- [[Code of Conduct]]
+**[[Code of Conduct]]**
